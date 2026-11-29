@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="La carta de Miga +: desayunos, bebidas y postres recién hechos."
+    />
+    <title>La Carta | Miga +</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Quicksand:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navegación fija + menú hamburguesa -->
+    <header class="navbar">
+      <a href="index.html" class="logo">miga <span class="plus">+</span></a>
+      <nav id="navMenu" class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html" class="active" aria-current="page">La carta</a>
+        <a href="historia.html">Nuestra historia</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="visitanos.html">Visítanos</a>
+      </nav>
+      <div class="nav-right">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Cambiar entre tema claro y oscuro"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir o cerrar menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sección del Menú Principal -->
+      <section class="menu-section">
+        <div class="menu-header">
+          <div class="badge yellow-badge">¿Qué te pide el cuerpo?</div>
+          <h2>Para cada antojo,<br />su momento.</h2>
+        </div>
+
+        <!-- Categoría 1: Desayunos -->
+        <h3 class="menu-category-title">De la cocina <span>DESAYUNOS</span></h3>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <img
+              src="imagen/tostadamenu.jpg"
+              alt="Tostada"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Tostada</h4>
+              <p>Pan blanco con tomates y queso cheddar.</p>
+              <div class="product-bottom">
+                <span class="product-price">$4.00</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="imagen/bolon.jpg" alt="Bolones" class="product-img" />
+            <div class="product-info">
+              <h4>Bolones</h4>
+              <p>
+                Bolón de verde crujiente relleno de queso y chicharrón,
+                acompañado de huevo frito.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$4.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/croissantrelleno.jpg"
+              alt="Croissant relleno"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Croissant relleno</h4>
+              <p>
+                Croissant artesanal, hojaldrado y dorado, relleno de jamón
+                ahumado y queso mozzarella derretido, con un toque de queso
+                crema.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$4.75</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="imagen/pancakes.jpg" alt="Pancakes" class="product-img" />
+            <div class="product-info">
+              <h4>Pancakes</h4>
+              <p>
+                Torre de pancakes esponjosos y dorados, bañados en miel de maple
+                y coronados con fresas frescas, arándanos y rodajas de banana.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$4.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="imagen/waffles.jpg" alt="Waffles" class="product-img" />
+            <div class="product-info">
+              <h4>Waffles</h4>
+              <p>
+                Torre de waffles dorados y crujientes con chispas de chocolate,
+                coronados con crema batida y bañados en salsa de chocolate.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$4.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/Bowldeyogur.jpg"
+              alt="Bowl de yogur con granola y frutos rojos"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Bowl de yogur con granola y frutos rojos</h4>
+              <p>
+                Bowl de yogur natural cremoso con granola crocante de avena y
+                almendras, decorado con frambuesas, arándanos frescos y hojitas
+                de menta.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$5.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img src="imagen/tigrillo.jpg" alt="Tigrillo" class="product-img" />
+            <div class="product-info">
+              <h4>Tigrillo</h4>
+              <p>
+                Tradicional tigrillo ecuatoriano de verde majado con huevo
+                revuelto y queso, cubierto con queso fresco rallado y cilantro
+                picado. Se sirve con huevo frito y aguacate.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$3.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/humitas.jpg"
+              alt="Humitas con queso"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Humitas con queso</h4>
+              <p>
+                Humitas tradicionales de choclo tierno, suaves y esponjosas,
+                envueltas en hoja de maíz y acompañadas de queso fresco.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$1.75</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Categoría 2: Bebidas y Postres -->
+        <h3 class="menu-category-title" style="margin-top: 4rem">
+          Bebidas &amp; Postres <span>EN TU TAZA O PLATO</span>
+        </h3>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <img
+              src="imagen/cafepasado.jpg"
+              alt="Café pasado"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Café pasado</h4>
+              <p>Filtrado al momento con granos de origen.</p>
+              <div class="product-bottom">
+                <span class="product-price">$1.25</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/tresleches.jpg"
+              alt="Tres leches"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Tres leches</h4>
+              <p>Bizcocho húmedo con crema batida.</p>
+              <div class="product-bottom">
+                <span class="product-price">$2.50</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/cheesecake-maracuya.jpg"
+              alt="Cheesecake de maracuyá"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Cheesecake de maracuyá</h4>
+              <p>Base de galleta y salsa de fruta fresca.</p>
+              <div class="product-bottom">
+                <span class="product-price">$3.25</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <img
+              src="imagen/frappé.jpg"
+              alt="Frappé de chocolate"
+              class="product-img"
+            />
+            <div class="product-info">
+              <h4>Frappé de chocolate</h4>
+              <p>
+                Frappé helado de chocolate cremoso, decorado con salsa de
+                chocolate, coronado con crema batida y trocitos de chocolate.
+              </p>
+              <div class="product-bottom">
+                <span class="product-price">$3.25</span>
+                <button class="btn btn-primary btn-sm btn-agregar">
+                  Agregar +
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Botones generales de acción -->
+        <div class="menu-footer-actions">
+          <a
+            href="https://wa.me/593963878149?text=Hola,%20quisiera%20finalizar%20un%20pedido%20de%20la%20carta%20de%20Miga+"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary btn-link"
+            >Finalizar Pedido</a
+          >
+          <button id="btnReservar" class="btn btn-secondary" type="button">
+            Reservar una mesa
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-naranja">
+      <div class="footer-top flex-container">
+        <div class="textos">
+          <h2>¿Nos tomamos un café?</h2>
+          <p>Pasa cuando quieras. Lo demás puede esperar.</p>
+        </div>
+        <a href="visitanos.html" class="btn-miga">
+          Te esperamos en Miga
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-middle grid-container">
+        <div class="col-logo">
+          <img
+            src="imagen/logomiga2.png"
+            alt="Logo de Miga"
+            class="logo-img"
+            onerror="this.style.display = 'none'"
+          />
+          <p class="slogan-footer">CAFÉ DE BARRIO • PEQUEÑOS PLACERES</p>
+        </div>
+        <div class="col-menu">
+          <h3>Date una vuelta</h3>
+          <ul>
+            <li><a href="menu.html">La carta</a></li>
+            <li><a href="historia.html">Nuestra historia</a></li>
+            <li><a href="espacio.html">El espacio</a></li>
+            <li><a href="visitanos.html">Visítanos</a></li>
+          </ul>
+        </div>
+        <div class="col-contacto">
+          <div class="badge-conversacion">¡Sigue la conversación!</div>
+          <a href="#" class="link-social">
+            @tucafeteria
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <p class="correo">yulexidc.99@gmail.com</p>
+          <p class="texto-pequeno">Redes y contacto de ejemplo.</p>
+        </div>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-bottom flex-container">
+        <p class="legales">
+          Miga es un nombre conceptual editable. Textos, precios, horarios y
+          ubicación de ejemplo: sustituir por la información real antes de
+          publicar.
+        </p>
+        <p class="firma">Hecho para quedarse.</p>
+      </div>
+    </footer>
+
+    <!-- Contador flotante de pedido (interacción JS) -->
+    <button
+      id="contadorPedido"
+      class="contador-pedido"
+      type="button"
+      aria-label="Artículos en tu pedido"
+      hidden
+    >
+      🛒 <span id="contadorNumero">0</span>
+    </button>
+
+    <!-- VENTANA MODAL DE RESERVAS -->
+    <div
+      id="modalReserva"
+      class="modal-reserva"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="tituloReserva"
+    >
+      <div class="modal-contenido">
+        <span
+          class="cerrar-modal"
+          id="cerrarModal"
+          role="button"
+          aria-label="Cerrar"
+          >&times;</span
+        >
+        <h3 id="tituloReserva">Reserva tu mesa</h3>
+        <form id="formularioReserva" novalidate>
+          <div class="form-grupo">
+            <label for="reservaNombre">Nombre:</label>
+            <input
+              type="text"
+              id="reservaNombre"
+              required
+              placeholder="Tu nombre"
+            />
+          </div>
+          <div class="form-grupo">
+            <label for="reservaFecha">Fecha y Hora:</label>
+            <input type="datetime-local" id="reservaFecha" required />
+          </div>
+          <div class="form-grupo">
+            <label for="reservaPersonas">Personas:</label>
+            <input
+              type="number"
+              id="reservaPersonas"
+              min="1"
+              max="10"
+              required
+              placeholder="Ej: 2"
+            />
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="width: 100%; margin-top: 10px"
+          >
+            Confirmar Reserva
+          </button>
+        </form>
+        <p id="mensajeConfirmacion" class="mensaje-exito" style="display: none">
+          ¡Tu reserva ha sido confirmada!
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

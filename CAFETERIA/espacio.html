@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="El espacio de Miga +: luz, madera y rincones para quedarse."
+    />
+    <title>El Espacio | Miga +</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Quicksand:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navegación fija + menú hamburguesa -->
+    <header class="navbar">
+      <a href="index.html" class="logo">miga <span class="plus">+</span></a>
+      <nav id="navMenu" class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">La carta</a>
+        <a href="historia.html">Nuestra historia</a>
+        <a href="espacio.html" class="active" aria-current="page">El espacio</a>
+        <a href="visitanos.html">Visítanos</a>
+      </nav>
+      <div class="nav-right">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Cambiar entre tema claro y oscuro"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir o cerrar menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sección Principal del Espacio -->
+      <section class="espacio-section">
+        <div class="espacio-header">
+          <div class="espacio-title reveal">
+            <div class="badge white-badge">Pasa, estás en tu casa</div>
+            <h2>Aquí, quedarse<br />es parte del plan.</h2>
+          </div>
+          <div class="espacio-desc reveal">
+            <p>
+              Luz que entra despacio, madera que se siente y rincones para estar
+              a gusto. En compañía o contigo.
+            </p>
+            <small>El espacio que imaginamos</small>
+          </div>
+        </div>
+
+        <!-- Contenedor de la ilustración con etiquetas flotantes -->
+        <div class="espacio-imagen-container">
+          <img
+            src="imagen/cafeteria2.kenia.jpg"
+            alt="Interior de Miga"
+            class="espacio-img"
+          />
+          <div class="bubble-tag top-left">Una mesa te está esperando</div>
+          <div class="bubble-tag bottom-right yellow-bg">
+            Sin mirar el reloj
+          </div>
+        </div>
+
+        <div class="espacio-footer">
+          <h3>Trae un libro. O nada en particular.</h3>
+          <p>
+            Para leer un capítulo, ponerte al día o simplemente ver pasar el
+            barrio.
+          </p>
+        </div>
+      </section>
+
+      <!-- GALERÍA / SLIDESHOW INTERACTIVO -->
+      <section class="galeria-section">
+        <div class="galeria-titulo">
+          <div class="badge yellow-badge">Un vistazo a Miga</div>
+          <h2>Nuestra galería</h2>
+          <p>Desliza entre nuestros rincones, tazas y antojos favoritos.</p>
+        </div>
+
+        <div class="slideshow" id="slideshow" aria-roledescription="carrusel">
+          <div class="slides-track">
+            <figure class="slide active">
+              <img
+                src="imagen/cafeteria2.kenia.jpg"
+                alt="Salón de la cafetería"
+              />
+              <figcaption>El salón principal</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="imagen/salonprincipal.jpg" alt="Rincón para quedarse" />
+              <figcaption>Un rincón para quedarse</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="imagen/cafefresco.jpg" alt="Café recién servido" />
+              <figcaption>Café recién servido</figcaption>
+            </figure>
+            <figure class="slide">
+              <img
+                src="imagen/capuchinoespacio.jpg"
+                alt="Capuchino de la casa"
+              />
+              <figcaption>Capuchino de la casa</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="imagen/dulcedeldia.jpg" alt="Torta artesanal" />
+              <figcaption>Dulce del día</figcaption>
+            </figure>
+          </div>
+
+          <button
+            class="slide-btn prev"
+            id="slidePrev"
+            type="button"
+            aria-label="Imagen anterior"
+          >
+            ‹
+          </button>
+          <button
+            class="slide-btn next"
+            id="slideNext"
+            type="button"
+            aria-label="Imagen siguiente"
+          >
+            ›
+          </button>
+
+          <div
+            class="slide-dots"
+            id="slideDots"
+            role="tablist"
+            aria-label="Seleccionar imagen"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Banner Final Rosa -->
+      <section class="quote-banner">
+        <div class="contenedor-mensaje-imagenes">
+          <img
+            src="imagen/tasadecafe.kenia.png"
+            alt="Taza de café"
+            class="img-decorativa"
+          />
+          <div class="quote-box">
+            <h2>
+              Hay días que se arreglan con una<br />taza y buena compañía.
+            </h2>
+            <span class="subtitle">ASÍ ENTENDEMOS MIGA</span>
+          </div>
+          <img
+            src="imagen/pan.kenia.png"
+            alt="Pan artesanal"
+            class="img-decorativa"
+          />
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-naranja">
+      <div class="footer-top flex-container">
+        <div class="textos">
+          <h2>¿Nos tomamos un café?</h2>
+          <p>Pasa cuando quieras. Lo demás puede esperar.</p>
+        </div>
+        <a href="visitanos.html" class="btn-miga">
+          Te esperamos en Miga
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-middle grid-container">
+        <div class="col-logo">
+          <img
+            src="imagen/logomiga2.png"
+            alt="Logo de Miga"
+            class="logo-img"
+            onerror="this.style.display = 'none'"
+          />
+          <p class="slogan-footer">CAFÉ DE BARRIO • PEQUEÑOS PLACERES</p>
+        </div>
+        <div class="col-menu">
+          <h3>Date una vuelta</h3>
+          <ul>
+            <li><a href="menu.html">La carta</a></li>
+            <li><a href="historia.html">Nuestra historia</a></li>
+            <li><a href="espacio.html">El espacio</a></li>
+            <li><a href="visitanos.html">Visítanos</a></li>
+          </ul>
+        </div>
+        <div class="col-contacto">
+          <div class="badge-conversacion">¡Sigue la conversación!</div>
+          <a href="#" class="link-social">
+            @tucafeteria
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <p class="correo">yulexidc.99@gmail.com</p>
+          <p class="texto-pequeno">Redes y contacto de ejemplo.</p>
+        </div>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-bottom flex-container">
+        <p class="legales">
+          Miga es un nombre conceptual editable. Textos, precios, horarios y
+          ubicación de ejemplo: sustituir por la información real antes de
+          publicar.
+        </p>
+        <p class="firma">Hecho para quedarse.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

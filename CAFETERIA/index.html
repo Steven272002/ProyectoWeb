@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Miga + | Cafetería de barrio. Café bien hecho, pan recién horneado y un ratito que es solo tuyo."
+    />
+    <title>Miga + | Cafetería de Barrio</title>
+    <!-- Fuentes de Google -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Quicksand:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navegación fija + menú hamburguesa -->
+    <header class="navbar">
+      <a href="index.html" class="logo">miga <span class="plus">+</span></a>
+      <nav id="navMenu" class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html" class="active" aria-current="page">Inicio</a>
+        <a href="menu.html">La carta</a>
+        <a href="historia.html">Nuestra historia</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="visitanos.html">Visítanos</a>
+      </nav>
+      <div class="nav-right">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Cambiar entre tema claro y oscuro"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir o cerrar menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sección Hero -->
+      <section class="hero">
+        <div class="hero-text reveal">
+          <div class="badge yellow-badge">¡Tu pausa tiene barrio!</div>
+          <h1>Lo bueno,<br />se toma<br />sin prisa.</h1>
+          <p>
+            Café bien hecho, algo recién horneado y un ratito que es solo tuyo.
+            Bienvenido a Miga.
+          </p>
+          <div class="hero-actions">
+            <a href="menu.html" class="btn btn-primary btn-link"
+              >Explora la carta ↗</a
+            >
+            <a href="espacio.html" class="link-text">Quédate un rato ↓</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img
+            src="imagen/kenialogo2.png"
+            alt="Logo de la cafetería Miga"
+            onerror="this.style.display = 'none'"
+          />
+        </div>
+      </section>
+
+      <!-- Cinta de características -->
+      <div class="marquee-banner">
+        <span>CAFÉ CON CARIÑO ✧ MIGA A MIGA ✧ CERO PRISAS ✧ MUCHO BARRIO</span>
+      </div>
+
+      <section class="features-banner">
+        <div class="feature-item reveal">
+          <strong>El café, con cariño.</strong>
+          <p>Cada taza merece su tiempo.</p>
+        </div>
+        <div class="feature-item reveal">
+          <strong>Lo sencillo, bien hecho.</strong>
+          <p>Pocos ingredientes. Mucho sabor.</p>
+        </div>
+        <div class="feature-item reveal">
+          <strong>Tu pausa de siempre.</strong>
+          <p>Una mesa, una charla, otro café.</p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE TESTIMONIOS -->
+      <section class="seccion-testimonios">
+        <div class="contenedor-titulos">
+          <h2>¿Qué dicen de nosotros?</h2>
+          <p>La experiencia miga+ a través de nuestros clientes</p>
+        </div>
+
+        <div class="contenedor-tarjetas-testimonio">
+          <!-- Tarjeta 1 -->
+          <article class="tarjeta-testimonio reveal">
+            <div class="perfil-cliente">
+              <div class="avatar-inicial" style="--avatar: var(--accent-pink)">
+                SR
+              </div>
+              <div class="info-cliente">
+                <h3>Sofía R.</h3>
+                <span>Estudiante</span>
+              </div>
+            </div>
+            <div class="calificacion-estrellas" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="texto-testimonio">
+              "El mejor lugar para estudiar. El café es increíble y el ambiente
+              súper tranquilo. ¡Mi favorito de la zona!"
+            </p>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="tarjeta-testimonio reveal">
+            <div class="perfil-cliente">
+              <div class="avatar-inicial" style="--avatar: var(--accent-green)">
+                MG
+              </div>
+              <div class="info-cliente">
+                <h3>Mateo G.</h3>
+                <span>Diseñador</span>
+              </div>
+            </div>
+            <div class="calificacion-estrellas" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="texto-testimonio">
+              "La panadería artesanal es de otro mundo. Siempre fresco y la
+              atención es de primera. Muy recomendado."
+            </p>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="tarjeta-testimonio reveal">
+            <div class="perfil-cliente">
+              <div
+                class="avatar-inicial"
+                style="--avatar: var(--accent-yellow)"
+              >
+                AM
+              </div>
+              <div class="info-cliente">
+                <h3>Alejandra M.</h3>
+                <span>Cliente Frecuente</span>
+              </div>
+            </div>
+            <div class="calificacion-estrellas" aria-label="5 de 5 estrellas">
+              ★★★★★
+            </div>
+            <p class="texto-testimonio">
+              "Me encanta venir a trabajar aquí. El wifi es rápido, los combos
+              son riquísimos y el personal es muy amable."
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-naranja">
+      <div class="footer-top flex-container">
+        <div class="textos">
+          <h2>¿Nos tomamos un café?</h2>
+          <p>Pasa cuando quieras. Lo demás puede esperar.</p>
+        </div>
+        <a href="visitanos.html" class="btn-miga">
+          Te esperamos en Miga
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-middle grid-container">
+        <div class="col-logo">
+          <img
+            src="imagen/logomiga2.png"
+            alt="Logo de Miga"
+            class="logo-img"
+            onerror="this.style.display = 'none'"
+          />
+          <p class="slogan-footer">CAFÉ DE BARRIO • PEQUEÑOS PLACERES</p>
+        </div>
+        <div class="col-menu">
+          <h3>Date una vuelta</h3>
+          <ul>
+            <li><a href="menu.html">La carta</a></li>
+            <li><a href="historia.html">Nuestra historia</a></li>
+            <li><a href="espacio.html">El espacio</a></li>
+            <li><a href="visitanos.html">Visítanos</a></li>
+          </ul>
+        </div>
+        <div class="col-contacto">
+          <div class="badge-conversacion">¡Sigue la conversación!</div>
+          <a href="#" class="link-social">
+            @tucafeteria
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <p class="correo">yulexidc.99@gmail.com</p>
+          <p class="texto-pequeno">Redes y contacto de ejemplo.</p>
+        </div>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-bottom flex-container">
+        <p class="legales">
+          Miga es un nombre conceptual editable. Textos, precios, horarios y
+          ubicación de ejemplo: sustituir por la información real antes de
+          publicar.
+        </p>
+        <p class="firma">Hecho para quedarse.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

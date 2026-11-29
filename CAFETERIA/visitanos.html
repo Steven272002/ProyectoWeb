@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Visítanos en Miga +: dirección, horarios, formulario de contacto y preguntas frecuentes."
+    />
+    <title>Visítanos | Miga +</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&family=Quicksand:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navegación fija + menú hamburguesa -->
+    <header class="navbar">
+      <a href="index.html" class="logo">miga <span class="plus">+</span></a>
+      <nav id="navMenu" class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">La carta</a>
+        <a href="historia.html">Nuestra historia</a>
+        <a href="espacio.html">El espacio</a>
+        <a href="visitanos.html" class="active" aria-current="page"
+          >Visítanos</a
+        >
+      </nav>
+      <div class="nav-right">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Cambiar entre tema claro y oscuro"
+        >
+          🌙
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir o cerrar menú"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="visit-section">
+        <div class="visit-container">
+          <!-- Columna Izquierda: Info -->
+          <div class="visit-info reveal">
+            <div class="badge green-badge">¡Nos vemos en la esquina!</div>
+            <h2>La próxima pausa<br />tiene una mesa.</h2>
+            <p class="subtitle">
+              Estamos a dos cuadras del Malecón, en el centro de Guayaquil.
+            </p>
+
+            <div class="info-grid">
+              <div>
+                <strong>Nos encuentras en</strong>
+                <p>Calle de ejemplo 123 y Av. Principal<br />Guayaquil</p>
+              </div>
+              <div>
+                <strong>Para quedarte</strong>
+                <p>Lun-Vie • 7:00 a 20:00<br />Sáb-Dom • 8:00 a 15:00</p>
+              </div>
+            </div>
+
+            <div class="contact-info">
+              <p>hola@miga.example</p>
+              <p>WhatsApp: +593 96 387 8149</p>
+            </div>
+
+            <a
+              href="https://www.google.com/maps"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary btn-link"
+              >Cómo llegar ↗</a
+            >
+          </div>
+
+          <!-- Columna Derecha: Mapa Ilustrado -->
+          <div class="visit-map reveal">
+            <iframe
+              src="https://www.google.com/maps?q=Malecon+2000,+Guayaquil,+Ecuador&output=embed"
+              class="mapa-real"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Ubicación de Miga + en Guayaquil"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULARIO DE CONTACTO CON VALIDACIÓN -->
+      <section class="contacto-section">
+        <div class="contacto-wrapper">
+          <div class="contacto-intro reveal">
+            <div class="badge yellow-badge">Escríbenos</div>
+            <h2>¿Nos cuentas algo?</h2>
+            <p>
+              Dudas, reservas grandes, eventos o solo saludar. Déjanos tu
+              mensaje y te respondemos pronto.
+            </p>
+          </div>
+
+          <form id="formContacto" class="form-contacto reveal" novalidate>
+            <div class="form-grupo">
+              <label for="nombre">Nombre *</label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                placeholder="Tu nombre"
+              />
+              <small class="error-msg" id="errorNombre"></small>
+            </div>
+
+            <div class="form-grupo">
+              <label for="email">Correo electrónico *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="tucorreo@ejemplo.com"
+              />
+              <small class="error-msg" id="errorEmail"></small>
+            </div>
+
+            <div class="form-grupo">
+              <label for="telefono">Teléfono (opcional)</label>
+              <input
+                type="tel"
+                id="telefono"
+                name="telefono"
+                placeholder="09XXXXXXXX"
+              />
+              <small class="error-msg" id="errorTelefono"></small>
+            </div>
+
+            <div class="form-grupo">
+              <label for="asunto">Asunto *</label>
+              <select id="asunto" name="asunto">
+                <option value="">Elige una opción...</option>
+                <option value="reserva">Reserva grande</option>
+                <option value="evento">Evento privado</option>
+                <option value="sugerencia">Sugerencia</option>
+                <option value="otro">Otro</option>
+              </select>
+              <small class="error-msg" id="errorAsunto"></small>
+            </div>
+
+            <div class="form-grupo">
+              <label for="mensaje">Mensaje *</label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                placeholder="Cuéntanos..."
+              ></textarea>
+              <small class="error-msg" id="errorMensaje"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%">
+              Enviar mensaje
+            </button>
+
+            <p
+              id="exitoContacto"
+              class="mensaje-exito"
+              role="status"
+              style="display: none"
+            >
+              ¡Gracias! Tu mensaje se envió correctamente. 🌿
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- ACORDEÓN DE PREGUNTAS FRECUENTES -->
+      <section class="faq-section">
+        <div class="faq-titulo">
+          <div class="badge white-badge">Antes de venir</div>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="accordion" id="accordion">
+          <article class="accordion-item">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              ¿Necesito reservar para ir?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                No hace falta. Puedes pasar cuando quieras. Para grupos grandes
+                o eventos, mejor escríbenos por el formulario o por WhatsApp.
+              </p>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              ¿Tienen opciones sin gluten o veganas?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Sí, siempre tenemos alternativas en la carta. Pregunta al
+                personal por las opciones del día.
+              </p>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              ¿Puedo trabajar o estudiar ahí?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                ¡Claro! Tenemos wifi, enchufes y rincones tranquilos pensados
+                para quedarse un buen rato.
+              </p>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button
+              class="accordion-header"
+              type="button"
+              aria-expanded="false"
+            >
+              ¿Aceptan mascotas?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Tu mascota es bienvenida en el área exterior. ¡Hasta tenemos
+                agua fresca para ellas!
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-naranja">
+      <div class="footer-top flex-container">
+        <div class="textos">
+          <h2>¿Nos tomamos un café?</h2>
+          <p>Pasa cuando quieras. Lo demás puede esperar.</p>
+        </div>
+        <a href="menu.html" class="btn-miga">
+          Mira la carta
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-middle grid-container">
+        <div class="col-logo">
+          <img
+            src="imagen/logomiga2.png"
+            alt="Logo de Miga"
+            class="logo-img"
+            onerror="this.style.display = 'none'"
+          />
+          <p class="slogan-footer">CAFÉ DE BARRIO • PEQUEÑOS PLACERES</p>
+        </div>
+        <div class="col-menu">
+          <h3>Date una vuelta</h3>
+          <ul>
+            <li><a href="menu.html">La carta</a></li>
+            <li><a href="historia.html">Nuestra historia</a></li>
+            <li><a href="espacio.html">El espacio</a></li>
+            <li><a href="visitanos.html">Visítanos</a></li>
+          </ul>
+        </div>
+        <div class="col-contacto">
+          <div class="badge-conversacion">¡Sigue la conversación!</div>
+          <a href="#" class="link-social">
+            @tucafeteria
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <p class="correo">yulexidc.99@gmail.com</p>
+          <p class="texto-pequeno">Redes y contacto de ejemplo.</p>
+        </div>
+      </div>
+
+      <hr class="linea-separadora" />
+
+      <div class="footer-bottom flex-container">
+        <p class="legales">
+          Miga es un nombre conceptual editable. Textos, precios, horarios y
+          ubicación de ejemplo: sustituir por la información real antes de
+          publicar.
+        </p>
+        <p class="firma">Hecho para quedarse.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
